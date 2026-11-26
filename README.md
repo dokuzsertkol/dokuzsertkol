@@ -2,6 +2,8 @@
 
 ### 📟 Embedded & Low Level Programming
 This is the part of programming that makes me feel like an engineer.
+- 🔗 [[C] Linux Pico W5500 SPI DMA TCP UART](https://github.com/dokuzsertkol/Linux-Pico-W5500-SPI-DMA-TCP-UART)  
+  Communication system that bridges a Linux host and an embedded Raspberry Pi Pico through Ethernet and UART.
 
 - 🔗 [[C] Linux Dual Pico 2W TCP/UART Bridge](https://github.com/dokuzsertkol/Linux-Dual-Pico-TCP-UART-Bridge)  
   Bidirectional networking bridge connecting two Raspberry Pi Pico 2 W boards through Wi-Fi, TCP and UART, targeting lossless data transfer at 1 Mbaud.

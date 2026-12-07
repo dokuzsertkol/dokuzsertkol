@@ -2,6 +2,9 @@
 
 ### 📟 Embedded & Low Level Programming
 This is the part of programming that makes me feel like an engineer.
+- 🔗 [[C] STM32 W5500 Pico 2W DAC-ADC Bridge](https://github.com/dokuzsertkol/STM32-W5500-Pico-2-W-DAC-ADC-Bridge)  
+  Communication project that carries packets from a Linux host through TCP, an STM32H7A3 Ethernet controller, I2C, a Raspberry Pi Pico 2 W ADC, and UART back to Linux.
+  
 - 🔗 [[C] Linux Pico W5500 SPI DMA TCP UART](https://github.com/dokuzsertkol/Linux-Pico-W5500-SPI-DMA-TCP-UART)  
   Communication system that bridges a Linux host and an embedded Raspberry Pi Pico through Ethernet and UART.
 
